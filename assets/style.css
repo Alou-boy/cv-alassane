@@ -1,0 +1,133 @@
+/*Style de la page HTML*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Raleway', sans-serif;
+    background: color #f5f5f5;
+    color:#333333;
+    line-height:1.6;
+}
+h1 h2 h3 h4{
+    font-family: 'Lato' , sans-serif;
+}
+.sidebar h2{
+    color: #17abb3;
+}
+.content h3{
+    color: #17abb3;
+}
+/*Structure de la page */
+.container{
+    display: flexbox;
+    width: 1160px;
+    justify-content: center;
+    background: #ffffff;
+}
+/*Colonnes*/
+.Colonnes{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+/*Colonne  de gauche*/
+.sidebar{
+    width: 30%;
+    background-color:#e3e3e3;
+    color: #333333;
+    padding: 20px;
+}
+.sidebar ul{
+    list-style:none;
+    margin-top: 10 px;
+}
+.skills li{
+    display: flex;
+    justify-content: space-between;
+}
+/*Colonne principale*/
+.content{
+    width:68%;
+    background-color: #ffffff;
+    padding: 20px;
+}
+/*En tête*/
+header{
+    display: flex;
+    background-color:#17abb3 ;
+    color: #ffffff;
+    align-items: center;
+    padding: 20px;
+}
+.info h1{
+    font-size: 28px;
+    margin-bottom: 5px;
+
+}
+.info h2{
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+.contact{
+    list-style: none;
+    display:  flex;
+    justify-content: center;
+    gap: 25px;
+    font-size: 14px;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+.photo img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-right: 400px;
+    margin-left: 40px;
+    transition: transform 0.3s ease;
+}
+.photo img:hover{
+    cursor: zoom-in;
+    transform: scale(1.05);
+}
+/*Sections*/
+section{
+    margin-top: 30px;
+}
+section h3{
+    background-color: #ffffff;
+    color: #333333;
+    display: inline-block;
+    border-bottom: 0px solid #333333;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+section ul{
+    list-style: none;
+    margin-top: 10px;
+}
+section ul li{
+    margin-bottom: 10px;
+}
+/*Pied de la page*/
+footer{
+    background-color: #17abb3;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+.reseaux img {
+  width: 30px;
+  margin: 0 8px;
+  transition: opacity 0.3s ease;
+}
+
+.reseaux img:hover {
+  opacity: 0.7;
+}
+
